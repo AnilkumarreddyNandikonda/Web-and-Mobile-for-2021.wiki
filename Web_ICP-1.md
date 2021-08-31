@@ -3,7 +3,7 @@ Welcome to the Web-and-Mobile-for-2021 wiki!
 NAME : Anilkumar reddy Nandikonda
 STUDENT ID : 16319573
 
-Video Submission : ![](https://github.com/AnilkumarreddyNandikonda/Web-and-Mobile-for-2021/blob/main/Documentation/ICP1.mp4)
+Video Submission : https://github.com/AnilkumarreddyNandikonda/Web-and-Mobile-for-2021/blob/main/Documentation/ICP1.mp4
 
 I have GitHub account already so I created new repository and then I clone to local machine.
 
