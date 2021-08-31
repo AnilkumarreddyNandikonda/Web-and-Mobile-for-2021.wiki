@@ -1,0 +1,35 @@
+Welcome to the Web-and-Mobile-for-2021 wiki!
+
+I have GitHub account already so I created new repository and then I clone to local machine.
+
+![](https://github.com/AnilkumarreddyNandikonda/Web-and-Mobile-for-2021/blob/main/Documentation/repository.png)
+
+
+I created 2 files 'Source' and 'Documentation' in local machine and sync to remote repository.
+![](https://github.com/AnilkumarreddyNandikonda/Web-and-Mobile-for-2021/blob/main/Documentation/doc%20%26%20sou.png)
+![](https://github.com/AnilkumarreddyNandikonda/Web-and-Mobile-for-2021/blob/main/Documentation/Doc%20%26%20Sou%20remote.png
+
+1.Show that you have WebStorm installed on your machine
+
+I have installed Webstorm by student email and created Hello.html then saved in source file.
+https://github.com/AnilkumarreddyNandikonda/Web-and-Mobile-for-2021/blob/main/Documentation/index.png
+
+2.Create a GitHubaccount. Create a repository in remote GitHub. Clone it to the local machine. Create 2 (Source and Documentation) directories in local GitHub 
+
+I have GitHub account already so I created new repository and then I clone to local machine.
+![](https://github.com/AnilkumarreddyNandikonda/Web-and-Mobile-for-2021/blob/main/Documentation/doc%20%26%20sou.png)
+
+
+![](https://github.com/AnilkumarreddyNandikonda/Web-and-Mobile-for-2021/blob/main/Documentation/repository.png)
+
+ 3.Take screenshots of a repository creation and put them in the documentation folder in the local repository,andsync it to the remote repository  
+
+I have created two folders namely source and Documentation where the documentation contains all the screenshots of the ICP.
+![](https://github.com/AnilkumarreddyNandikonda/Web-and-Mobile-for-2021/blob/main/Documentation/doc%20%26%20sou.png)
+
+4.Create an HTML document named "index.html" and place it in the source folder
+
+In task 4 a single HTML Document is created which is index.html and is placed in source folder.
+![](https://github.com/AnilkumarreddyNandikonda/Web-and-Mobile-for-2021/blob/main/Documentation/source.png)
+
+5.Write about your repository in README.MD file
