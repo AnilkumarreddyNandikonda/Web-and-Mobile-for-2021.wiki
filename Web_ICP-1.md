@@ -33,3 +33,22 @@ In task 4 a single HTML Document is created which is index.html and is placed in
 ![](https://github.com/AnilkumarreddyNandikonda/Web-and-Mobile-for-2021/blob/main/Documentation/source.png)
 
 5.Write about your repository in README.MD file
+
+ The screenshot of the readme file which describes in brief about the coursework.
+https://github.com/AnilkumarreddyNandikonda/Web-and-Mobile-for-2021/blob/main/Documentation/readme.png
+
+7.Create a branch for your repo and make a pull request
+![](https://github.com/AnilkumarreddyNandikonda/Web-and-Mobile-for-2021/blob/main/Documentation/7.png)
+
+8.Create an issue and describe your pull request 
+
+![](https://github.com/AnilkumarreddyNandikonda/Web-and-Mobile-for-2021/blob/main/Documentation/issue.png)
+
+9.Sync both local repositories with the source and documentation folders with the remote repository
+
+![](https://github.com/AnilkumarreddyNandikonda/Web-and-Mobile-for-2021/blob/main/Documentation/sync.png)
+
+10.Fork any existing repository
+
+![](https://github.com/AnilkumarreddyNandikonda/Web-and-Mobile-for-2021/blob/main/Documentation/fork.png)
+
